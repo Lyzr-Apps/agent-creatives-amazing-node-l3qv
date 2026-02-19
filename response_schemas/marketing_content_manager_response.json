@@ -1,0 +1,68 @@
+{
+  "agent_name": "Marketing Content Manager",
+  "agent_id": "6997764531f64502bf319cb7",
+  "description": "Coordinates the SEO research and content writing workflow. Routes the user's topic to the SEO agent first, then passes research findings to the content writer, and aggregates the final article with SEO metadata into one output.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "seo_brief": {
+      "target_keywords": [
+        "string"
+      ],
+      "secondary_keywords": [
+        "string"
+      ],
+      "competitor_insights": [
+        "string"
+      ],
+      "content_gaps": [
+        "string"
+      ],
+      "suggested_headings": [
+        "string"
+      ],
+      "suggested_word_count": "string",
+      "meta_description_guidance": "string"
+    },
+    "article": {
+      "meta_title": "string",
+      "meta_description": "string",
+      "article_body": "string",
+      "word_count": "string",
+      "internal_linking_suggestions": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "seo_brief": {
+      "target_keywords": [
+        "sample string"
+      ],
+      "secondary_keywords": [
+        "sample string"
+      ],
+      "competitor_insights": [
+        "sample string"
+      ],
+      "content_gaps": [
+        "sample string"
+      ],
+      "suggested_headings": [
+        "sample string"
+      ],
+      "suggested_word_count": "sample string",
+      "meta_description_guidance": "sample string"
+    },
+    "article": {
+      "meta_title": "sample string",
+      "meta_description": "sample string",
+      "article_body": "sample string",
+      "word_count": "sample string",
+      "internal_linking_suggestions": [
+        "sample string"
+      ]
+    }
+  }
+}

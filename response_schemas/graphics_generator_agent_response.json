@@ -1,0 +1,34 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "6997765431f64502bf319cb9",
+  "description": "Creates a hero image and 1-2 supporting graphics for the blog post based on the article title, theme, and key visual concepts extracted from the content.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "image_descriptions": [
+      {
+        "title": "string",
+        "description": "string",
+        "type": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "image_descriptions": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "type": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
